@@ -8,10 +8,11 @@
 |3.	What should be the maximum weight of Machine?|The maximum weight of the machine should be less than 1 kilogram|	Constraint
 |4.	What should be the Size of Machine?|The dimensions of the machine should not exceed 5 x 5 x 5 cubic feet|Constraint
 |5.	Should the machine be user friendly?|Yes, the machine should be user friendly to people of all ages.|Objective
-|6.	What other features are expected?|I} The maze should be movable.II} The lower part of the machine should be strong and durable.III} The maze should hold the weight and moment of the marble.|Functions
+|6.	What other expected objectives?|I} The lower part of the machine should be strong and durable.II} The maze should hold the weight and moment of the marble.|Objectives
 |7. How much machine can cost?|The machine should not cost more than 3000 rupees.|Constraint
 |8. What material should be used to build the machine?|The maze labyrinth should be made out of cardboard, as it is bio-degradable.|Objective 
 |9. How many games are expected in the machine?|The machine will include only one game|Constraint
+|10. What all functions should be performed by it?|1.The maze should be movable 2.The maze should be controlled 3.Indication for start and stop.|Functions.
 
 
 
@@ -37,10 +38,11 @@ Step 1. Prepare a list of design objectives
 |3.|The machine should be user-friendly.
 |4.|It should be entertaining.
 |5.|Should provide a sense of rejuvenation.
+|6.|The machine should be strong and durable, also hold the weight and moment of the marble.
 
 
 
-###### *Problem definition version 1.1: - Design a semi-automatic maze labyrinth machine, it should be portable and user-friendly and should be very entertaining and rejuvenating.
+###### *Problem definition version 1.1: - Design a semi-automatic maze labyrinth machine, it should be portable and user-friendly and should be very entertaining and rejuvenating, also hold the weight and moment of the marble. The base of the machine should be strong and durable to hold the maze. 
 
 
 
