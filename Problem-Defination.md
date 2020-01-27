@@ -55,7 +55,7 @@ Step 1. Prepare a list of design constraints
 |3.|The weight of the machine should not increase 1 kilogram
 |4.|It should work for 3 hours continuously
 |5.|It should be durable
-|1.|The dimensions of the machine should be less than 5 x 5 x 5 feet
+|6.|The dimensions of the machine should be less than 5 x 5 x 5 feet
 
 
 
@@ -71,10 +71,8 @@ Step 1. Prepare a list of design functions
 |Sl.No.|Constraints
 |------|----------
 |1.|The maze should be movable.
-|2.|The lower part of the machine should be strong and durable.
-|3.|The maze should hold the weight and moment of the marble.
-|4.|The maze should be controlled.
-|5.|Indication for start and stop.
+|2.|The maze should be controlled.
+|3.|Indication for start and stop.
 
 
 
