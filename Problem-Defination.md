@@ -42,7 +42,7 @@ Step 1. Prepare a list of design objectives
 
 
 
-###### *Problem definition version 1.1: - Design a semi-automatic maze labyrinth machine, it should be portable and user-friendly and should be very entertaining and rejuvenating, also hold the weight and moment of the marble. The base of the machine should be strong and durable to hold the maze. 
+###### *Problem definition version 1.1: - Design a semi-automatic maze labyrinth machine, it should be portable and user-friendly and should be very entertaining and rejuvenating, also hold the weight and moment of the marble. The base of the machine should be strong and durable to hold the maze and also should be affordable
 
 
 
