@@ -6,10 +6,10 @@
 
 |Sl.No.|OBJECTIVE|WEIGHTAGE
 |------|---------|---------
-|1|Semi-Automatic|	
-|2|User Friendly and Aesthetic| 
-|3|Portability|	
-|4|Cost|
+|1|Semi-Automatic|9
+|2|User Friendly and Aesthetic|7 
+|3|Portability|5	
+|4|Cost|2
 	
 
 ## 2.6.2 Pugh Chart
@@ -17,13 +17,13 @@
 ##### Table 8: Pugh chart
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4
 |----------|---------|---------|---------|---------
-|Semi-Automatic|			
-|User Friendly and Aesthetic|				
-|Portability|				
-|Cost|				
-|+ Score|				
-|-Score|				
-|Total|				
+|Semi-Automatic|+|+|DATUM|+			
+|User Friendly and Aesthetic|+|++|DATUM|-			
+|Portability|-|+|DATUM|+			
+|Cost|+|-|DATUM|+			
+|+ Score|18|28|0|23				
+|-Score|5|7|0|7				
+|Total|13|21|0|16			
 
 ## 2.6.3 Justification
 
