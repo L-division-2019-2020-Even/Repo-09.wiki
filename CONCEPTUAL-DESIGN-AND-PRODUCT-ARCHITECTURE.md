@@ -1,4 +1,4 @@
-## 2.1 Establishing Functions 
+## 2.1 Establishing functions
 |Sl.No|FUNCTIONS
 |-----|---------
 |1|INDICATION FOR START AND FINISH
