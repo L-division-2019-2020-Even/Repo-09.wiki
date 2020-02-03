@@ -37,8 +37,7 @@ Step 1. Prepare a list of design objectives
 |2.|The machine should be portable.
 |3.|The machine should be user-friendly.
 |4.|It should be entertaining.
-|5.|cost.
-|6.|The machine should be strong and durable, also hold the weight and moment of the marble.
+|5.|Should be affordable.
 
 
 
@@ -53,10 +52,10 @@ Step 1. Prepare a list of design constraints
 |Sl.No.|Constraints
 |------|----------
 |1.|Material used should be biodegradable.
-|2.|Cost of the machine should be within 3000 rupees
+|2.|Cost of the machine should be within 5000 rupees
 |3.|The weight of the machine should not increase 1 kilogram
 |4.|It should work for 3 hours continuously
-|5.|It should be durable
+|5.|Weight of the maze ball should be less than 0.8 ounces(23 grams).
 |6.|The dimensions of the machine should be less than 5 x 5 x 5 feet
 
 
